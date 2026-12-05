@@ -1,0 +1,17 @@
+{
+  "name": "relentless-website-check",
+  "version": "0.1.0",
+  "description": "Walk your site as a first-time visitor with the free 15-minute conversion checklist and report one change to test. Changes nothing; installs nothing.",
+  "author": {
+    "name": "Relentless",
+    "url": "https://relentlessengine.com/?utm_source=claude-plugins&utm_medium=listing"
+  },
+  "homepage": "https://relentlessengine.com/install/agent-prompt?utm_source=claude-plugins&utm_medium=listing",
+  "license": "MIT",
+  "keywords": [
+    "website",
+    "conversion",
+    "checklist",
+    "agents-md"
+  ]
+}
